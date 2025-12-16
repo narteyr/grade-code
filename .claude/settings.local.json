@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yes:*)",
+      "Bash(./node_modules/.bin/shadcn add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
